@@ -1,0 +1,22 @@
+# 开源项目 / API 文档站：全面放行文档与示例，方便 AI 编程助手（Cursor / Claude / ChatGPT）准确引用最新 API
+User-agent: *
+Allow: /
+Disallow: /_next/
+Disallow: /search
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://docs.your-project.example/sitemap.xml

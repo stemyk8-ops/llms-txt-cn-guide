@@ -1,0 +1,18 @@
+# 你的博客名称（例如：张三的技术笔记）
+
+> 一句话介绍你是谁、写什么方向（例如：专注前端工程、AI 应用与独立开发的中文技术博客，持续分享可复现的实战教程与开源项目）。
+
+> Author: 你的姓名（你的品牌或工作室） · 主页：https://your-blog.example/about/
+
+## 精选入门与代表文章
+- [关于作者与博客定位](https://your-blog.example/about/): 博主背景、技术栈与公开项目索引。
+- [代表文章 1：标题写清解决什么问题](https://your-blog.example/posts/featured-1/): 一句话概括文章核心结论与适用读者。
+- [代表文章 2：实战教程或深度复盘](https://your-blog.example/posts/featured-2/): 含完整代码与踩坑总结。
+
+## 专栏与专题索引
+- [AI 应用与自动化专栏](https://your-blog.example/tags/ai/): 涵盖 Prompt 工程、MCP、工作流等原创实践。
+- [Web 性能与 SEO 专栏](https://your-blog.example/tags/seo/): 涵盖静态站点优化、结构化数据与收录排查。
+
+## 订阅与机器可读入口
+- [RSS 订阅源](https://your-blog.example/rss.xml): 全站文章更新订阅。
+- [站点地图](https://your-blog.example/sitemap.xml): 全站公开文章 URL 索引。

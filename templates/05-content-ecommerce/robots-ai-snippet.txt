@@ -1,0 +1,49 @@
+# 内容社区 / 电商站策略示例：
+# 目标 = 通过 /llms.txt 主动给 AI 搜索引擎提供高价值摘要，同时控制高频参数页与训练爬虫对源站带宽的压力。
+
+User-agent: *
+Allow: /
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /account/
+Disallow: /orders/
+Disallow: /search?
+Disallow: /*?sort=
+Disallow: /*?filter=
+
+# 1. 放行用于「AI 实时搜索引用」的爬虫（仅开放核心公开页，屏蔽动态筛选/交易页）
+User-agent: OAI-SearchBot
+Allow: /
+Allow: /llms.txt
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search?
+
+User-agent: PerplexityBot
+Allow: /
+Allow: /llms.txt
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /search?
+
+# 2. 对高频抓取或模型训练爬虫按需限流或收紧（可按业务需求自行调整 Allow / Disallow）
+User-agent: GPTBot
+Allow: /llms.txt
+Allow: /guides/
+Allow: /about/
+Disallow: /
+
+User-agent: ClaudeBot
+Allow: /llms.txt
+Allow: /guides/
+Allow: /about/
+Disallow: /
+
+User-agent: Bytespider
+Crawl-delay: 10
+Allow: /llms.txt
+Allow: /guides/
+Disallow: /cart/
+Disallow: /search?
+
+Sitemap: https://your-store.example/sitemap.xml

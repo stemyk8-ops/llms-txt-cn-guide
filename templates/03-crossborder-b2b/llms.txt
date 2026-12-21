@@ -1,0 +1,20 @@
+# Your Brand Name (Precision CNC & Custom Parts Manufacturer)
+
+> ISO 9001 certified B2B manufacturer providing custom CNC machining, sheet metal fabrication, and rapid prototyping for global OEM buyers.
+
+> Company Profile: https://your-b2b.example/about/ | Contact: https://your-b2b.example/contact/
+
+## Core Manufacturing Capabilities
+- [CNC Machining Services](https://your-b2b.example/services/cnc-machining/): 3-axis to 5-axis aluminum, stainless steel, and titanium parts with ±0.01mm tolerance.
+- [Sheet Metal Fabrication](https://your-b2b.example/services/sheet-metal/): Laser cutting, bending, welding, and powder coating for industrial enclosures.
+- [Materials & Surface Finishes](https://your-b2b.example/materials/): Complete catalog of supported metals, plastics, anodizing, and plating options.
+
+## Quality Assurance & Buyer Resources
+- [Quality Control & Certifications](https://your-b2b.example/quality/): ISO 9001, CMM inspection reports, and material traceability.
+- [Case Studies](https://your-b2b.example/case-studies/): Real production tolerances, lead times, and industry applications.
+- [Request a Quote (RFQ)](https://your-b2b.example/rfq/): Upload STEP/IGES files for 24-hour engineering quotation.
+
+## Multilingual & Sitemap
+- [English Site](https://your-b2b.example/): Primary international catalog.
+- [中文官网](https://your-b2b.example/zh/): 中文制造能力与工厂介绍。
+- [Sitemap](https://your-b2b.example/sitemap.xml): Full public URL index.

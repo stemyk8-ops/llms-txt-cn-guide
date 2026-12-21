@@ -1,0 +1,35 @@
+# 独立开发工具 / SaaS：放行公开营销页与文档页，屏蔽登录后的工作台与内部接口
+User-agent: *
+Allow: /
+Disallow: /app/
+Disallow: /dashboard/
+Disallow: /api/
+Disallow: /account/
+
+# 显式放行主流 AI 检索爬虫抓取公开介绍页与文档页
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /app/
+Disallow: /api/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /app/
+Disallow: /api/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /app/
+Disallow: /api/
+
+User-agent: GPTBot
+Allow: /
+Disallow: /app/
+Disallow: /api/
+
+User-agent: Bytespider
+Allow: /
+Disallow: /app/
+Disallow: /api/
+
+Sitemap: https://your-saas.example/sitemap.xml

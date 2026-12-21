@@ -1,0 +1,25 @@
+# 跨境外贸 / 多语言独立站：放行产品目录、工艺页与案例页，屏蔽询盘后台与购物车路径
+User-agent: *
+Allow: /
+Disallow: /cart/
+Disallow: /checkout/
+Disallow: /wp-admin/
+Disallow: /rfq-submissions/
+
+# 面向海外买家 AI 搜索（ChatGPT Search / Perplexity / Claude）显式放行
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://your-b2b.example/sitemap.xml

@@ -1,0 +1,18 @@
+# Project Name (Open-Source Library / API Docs)
+
+> One-sentence summary: Lightweight open-source [category] toolkit for [runtime/language] with zero external dependencies and full TypeScript/ESM support.
+
+> Maintainer: Your Name / Organization | GitHub: https://github.com/your-org/your-repo
+
+## Getting Started
+- [Installation & Quick Start](https://docs.your-project.example/getting-started/): Install via npm/pip/cargo and run your first example in 2 minutes.
+- [Core Concepts](https://docs.your-project.example/concepts/): Architecture overview, lifecycle, and design trade-offs.
+
+## API Reference & Guides
+- [API Reference](https://docs.your-project.example/api/): Complete method signatures, parameters, return types, and error codes.
+- [Configuration Guide](https://docs.your-project.example/config/): Environment variables, CLI flags, and production defaults.
+- [Migration & Troubleshooting](https://docs.your-project.example/troubleshooting/): Common errors and version upgrade notes.
+
+## Optional Full Context & Releases
+- [Full Documentation Index (llms-full.txt)](https://docs.your-project.example/llms-full.txt): Optional concatenated Markdown docs for LLM coding assistants.
+- [GitHub Releases](https://github.com/your-org/your-repo/releases): Version history and breaking changes.

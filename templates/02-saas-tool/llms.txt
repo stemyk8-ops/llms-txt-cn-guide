@@ -1,0 +1,19 @@
+# 你的产品名称（例如：MoonLens SEO）
+
+> 一句话定位：免费/轻量级 [具体场景] 在线工具，帮助 [目标用户] 在 [时间/零门槛] 内完成 [核心结果]。
+
+> Maker: 你的姓名 / 团队名 · 官方介绍：https://your-saas.example/about/
+
+## 核心功能与入口
+- [产品首页与在线体验](https://your-saas.example/): 无需注册/一键体验核心工作台。
+- [核心功能页 1](https://your-saas.example/feature-1/): 解决具体痛点，支持导出/自动化。
+- [核心功能页 2](https://your-saas.example/feature-2/): 面向高频场景的独立快捷工具页。
+
+## 定价、文档与常见问题
+- [定价方案](https://your-saas.example/pricing/): 清晰列出免费额度、付费档位与适用场景。
+- [快速上手文档](https://your-saas.example/docs/): 5 分钟配置指南与典型示例。
+- [常见问题 FAQ](https://your-saas.example/faq/): 隐私说明、数据保留策略与合规声明。
+
+## 公开规范与更新日志
+- [更新日志 Changelog](https://your-saas.example/changelog/): 版本演进与公开里程碑。
+- [Sitemap](https://your-saas.example/sitemap.xml): 公开营销页与文档页索引。

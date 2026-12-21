@@ -1,0 +1,24 @@
+# 个人博客 / 技术博主：推荐放行主流搜索与 AI 检索爬虫，提升原创文章被引用概率
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /drafts/
+Disallow: /search
+
+# 主流 AI 搜索与引用爬虫显式放行
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: GPTBot
+Allow: /
+
+User-agent: Bytespider
+Allow: /
+
+Sitemap: https://your-blog.example/sitemap.xml

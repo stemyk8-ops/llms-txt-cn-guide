@@ -1,0 +1,31 @@
+{
+  "name": "llms-txt-cn-guide",
+  "version": "1.0.0",
+  "description": "中文网站 llms.txt 标准写法与 AI 爬虫 robots.txt 模板指南（含 2026-12-21 中英文 30 站离线实测数据与 5 套即用模板）",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "test": "node scripts/validate_templates.mjs"
+  },
+  "keywords": [
+    "llms-txt",
+    "geo",
+    "seo",
+    "ai-crawler",
+    "robots-txt",
+    "chinese"
+  ],
+  "author": {
+    "name": "晏柯（月光AI工作室）",
+    "url": "https://seo.xylzy.top/about/"
+  },
+  "homepage": "https://seo.xylzy.top/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/stemyk8-ops/llms-txt-cn-guide.git"
+  },
+  "license": "MIT"
+}
