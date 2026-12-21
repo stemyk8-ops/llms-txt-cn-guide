@@ -76,7 +76,8 @@ check("README.md contains verified benchmark stats, all 5 template links, 3 ecos
     "https://seo.xylzy.top/",
     "https://github.com/stemyk8-ops/moonlens-seo-mcp",
     "https://github.com/marketplace/actions/moonlens-seo-ai-crawler-check",
-    "./checklist/AI-READINESS-CHECKLIST.md"
+    "./checklist/AI-READINESS-CHECKLIST.md",
+    "./SHOWCASE.md"
   ];
   for (const link of requiredLinks) {
     assert.ok(readme.includes(link), `README.md missing required link: ${link}`);
@@ -85,6 +86,24 @@ check("README.md contains verified benchmark stats, all 5 template links, 3 ecos
     assert.ok(readme.includes(`./${dir}/llms.txt`), `README.md missing link to ${dir}/llms.txt`);
     assert.ok(readme.includes(`./${dir}/robots-ai-snippet.txt`), `README.md missing link to ${dir}/robots-ai-snippet.txt`);
   }
+});
+
+check("SHOWCASE.md exists with verified initial sites, MoonLens link, and author attribution", () => {
+  const showcase = fs.readFileSync(path.join(root, "SHOWCASE.md"), "utf8");
+  assert.ok(showcase.includes("https://seo.xylzy.top/"));
+  assert.ok(showcase.includes("https://seo.xylzy.top/llms.txt"));
+  assert.ok(showcase.includes("https://www.bilibili.com/llms.txt"));
+  assert.ok(showcase.includes("https://www.oschina.net/llms.txt"));
+  assert.ok(showcase.includes("官方实测样本"));
+  assert.ok(showcase.includes("晏柯（月光AI工作室）"));
+  assert.ok(showcase.includes("https://seo.xylzy.top/about/"));
+});
+
+check(".github/PULL_REQUEST_TEMPLATE.md exists with PR checklist and MoonLens verification link", () => {
+  const prTpl = fs.readFileSync(path.join(root, ".github/PULL_REQUEST_TEMPLATE.md"), "utf8");
+  assert.ok(prTpl.includes("SHOWCASE.md"));
+  assert.ok(prTpl.includes("https://seo.xylzy.top/"));
+  assert.match(prTpl, /- \[ \]/);
 });
 
 console.log(`\nAll ${checks} checks passed.`);

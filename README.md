@@ -2,6 +2,8 @@
 
 > **English Summary**: A practical Chinese guide and 5 ready-to-use `llms.txt` + AI crawler `robots.txt` templates for blogs, SaaS tools, cross-border B2B sites, open-source docs, and content/e-commerce sites — backed by a real offline benchmark of 30 global & Chinese websites (measured `2026-12-21`). Maintained by **Yan Ke (Moonlight AI Studio) / 晏柯（月光AI工作室）** ([About](https://seo.xylzy.top/about/)).
 
+> 🏆 **中文独立站 `llms.txt` 名人堂**：已上线真实 `/llms.txt`？欢迎站长免费提 PR 登记你的网站上墙展示 → **[点击进入 SHOWCASE.md](./SHOWCASE.md)**（登记前推荐先用 [MoonLens SEO](https://seo.xylzy.top/) 一键验真）
+
 ---
 
 ## 一句话看懂 `llms.txt` 与「假 200（HTML 兜底页）」陷阱
