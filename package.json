@@ -8,7 +8,7 @@
     "node": ">=18"
   },
   "scripts": {
-    "test": "node scripts/validate_templates.mjs"
+    "test": "node scripts/validate_templates.mjs && node --test \"tests/*.test.mjs\""
   },
   "keywords": [
     "llms-txt",
